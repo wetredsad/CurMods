@@ -1,6 +1,6 @@
 # CurMods
 This app mods your cursor. (made with claude, expect some bugs)
-# How to install.
+# How to Install
 1. Extract the ZIP Folder.
 2. Open the dist folder.
 3. Run CursorSwing.exe
